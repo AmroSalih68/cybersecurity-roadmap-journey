@@ -1,6 +1,6 @@
 # cybersecurity-roadmap-journey
 My 24-month cybersecurity journey, from networking fundamentals to SOC analysis and red teaming. Monthly lab projects, reports and notes to show how the roadmap begins and grows.
-month-01-networking/README.md
+
 # Network Analysis Report
 
 Amro · 26 December 2026 · Lab project
@@ -39,7 +39,7 @@ Wireshark, tcpdump, curl, ping, ip
 ## 5. Packet Observations
 
 ### DNS, TCP handshake, HTTP and termination
-![DNS and HTTP](images/dns_http.png)
+![DNS and HTTP](dns_http.png)
 
 - **DNS (packets 6-7):** example.com resolved to 104.20.23.154 and 172.66.147.243 in about 154 ms.
 - **Handshake (8-10):** SYN, SYN-ACK, ACK. The server replied after about 294 ms.
@@ -47,13 +47,13 @@ Wireshark, tcpdump, curl, ping, ip
 - **Termination (15-17):** FIN-ACK, FIN-ACK, ACK.
 
 ### ARP and ICMP
-![ARP and ICMP](images/arp_icmp.png)
+![ARP and ICMP](arp_icmp.png)
 
 - **ARP (70-71, 164-165):** the gateway and my laptop learned each other's MAC addresses (hidden here).
 - **ICMP (166-169):** two requests and two replies from 8.8.8.8, about 55 ms and 75 ms. TTL was 64 outgoing and 113 in replies.
 
 ### TLS
-![TLS Client Hello](images/tls_sni.png)
+![TLS Client Hello](tls_sni.png)
 
 Packets 15973 and 16089 are Client Hello messages with SNI=example.com. TLS encrypted the HTTP request and response.
 
